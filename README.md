@@ -18,4 +18,11 @@ para mitigação de invação e danos desativar serviços desnecesarios,utilizar
 *******************************************************************************************************************************************
 
 
+acesssado a pagina dvwa com o ip alvo e o endereço de acesso
+usado o usuario user e a senha 123
+aberto a barra de navegador ao clicar com o botao de login com o uusuario e sennha ele mostra o login e senha e que o login falhou.
+No terminal do kali usado os comandos **echo -e "123456\npassword\nquerty\nmsfadmin" > pass.txt´** para criar lista de senhas
+e usado o comando **echo -e "users\nmsfadmin\nadmin\nroot" >users.txt** para criar lista de usuarios.
+
+
 
