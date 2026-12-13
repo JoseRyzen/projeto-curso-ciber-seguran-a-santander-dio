@@ -16,6 +16,10 @@ na maquina kali no terminal usado o comando ftp e ip alvo da maquina metasploit 
 concluido a força bruta de lista de senhas e usuarios com medusa.
 para mitigação de invação e danos desativar serviços desnecesarios,utilizar protocolos mais modernos com autenticação forte, usar senhas nao previsiveis com muitos caracteres ,caracteres especiais,longas,imprevisiveis e alteradas periodicamente,ter bloqueio por numeros de tentativas,manter os serviços atualizados e validados, utilizar mfa,ter auditorias periodicas e monirar e informar qualquer incidente de segurnaça para a area responsavel,ter controle de acesso e configuração correta para maior segurança.ter firewal ativo  e antivirus ativo e atualizado.
 
+
+
+
+
 *******************************************************************************************************************************************
 
 
