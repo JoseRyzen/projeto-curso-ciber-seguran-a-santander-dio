@@ -1,5 +1,6 @@
 # projeto-curso-ciber-seguran-a-santander-dio
-# projeto de estudo do curso de cibersegurança santander dio 
+# projeto de estudo do curso de cibersegurança santander dio
+# Utilizando quebra de senhas com força bruta com medusa.
 Baixando o programa oracle virtual box instalado e configurado
 Baixado a iso kali instalada na oracle virtual box configurada a maquina virtual kali e a rede em rede exclusiva host only
 Baixado o metaesploit instalado, configurada a maquina virtual e a rede em exclusiva host only
