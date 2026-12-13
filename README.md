@@ -40,4 +40,7 @@ ele vai enumera com a ferramenta todos os paramentos de enumeração para o ip a
 usar o comando no terminal **less enum4_output.txt** para arbrir o arquivo criado de enumeração
 
 
+criando wordlist de usuarios
+utilizar o comando no console para criar wordlist de usuarios **echo -e "user\nmsfadmin\nservuce" > smb_users.txt**
+utilizar o comado no console para criar wordlist de senhas **echo -e "password\n123456\nWelcome123\nmsfadmin" > senhas_spray.txt**
 
