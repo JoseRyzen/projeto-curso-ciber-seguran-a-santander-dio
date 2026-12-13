@@ -51,6 +51,6 @@ utilizar o comando no console do terminal do kali linux para acessar com o smbcl
 **smbclient -L //192.168.56.102 -U msfadmin**
 utilizar a senha **msfadmin** para acesso ao smbclient.
 
-para mitigar riscos se dever ter senhas fortes e exípiradas regularmente,complexas e trocadas a cada periodo,autentificação multi fator,bloqueio de ips apos multiplas tentativas de login, monitoramento inteligente de log e comportamentos, segmentação da rede. serviços internos não devem ser expostos abertamente, auditorias regulares com ferramentas como o  medusa para proteger.
+para mitigar riscos se dever ter senhas fortes e exípiradas regularmente,complexas e trocadas a cada periodo,autentificação multi fator,bloqueio de ips apos multiplas tentativas de login, monitoramento inteligente de log e comportamentos, segmentação da rede. serviços internos não devem ser expostos abertamente, auditorias regulares com ferramentas como o  medusa para proteger,usar scaners como openvas para antecipar vetores de ataques.
 
 
