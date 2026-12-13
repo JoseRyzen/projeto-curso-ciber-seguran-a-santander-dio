@@ -34,7 +34,10 @@ para eviar acesso web com medusa para mitigar adicionar limites de tentativas po
 ******************************************************************************************************************************************
 
 
-
+ataque de enumeração smb  e paswaord spraying
+no console do kali rodar o comando **enum4linux -a 192.168.56.102 | tee enum4_output.txt**
+ele vai enumera com a ferramenta todos os paramentos de enumeração para o ip alvo e gravar toda a saida no arquivo .txt.
+usar o comando no terminal **less enum4_output.txt** para arbrir o arquivo criado de enumeração
 
 
 
